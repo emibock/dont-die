@@ -237,6 +237,26 @@ button:disabled {
   opacity: 1 !important;
 }
 
+/* Random Task Highlight Animation */
+.random-task-highlight {
+  animation: highlightPulse 3s ease-in-out;
+  position: relative;
+}
+
+@keyframes highlightPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(37, 99, 235, 0);
+  }
+  10%, 30%, 50%, 70%, 90% {
+    box-shadow: 0 0 0 8px rgba(37, 99, 235, 0.4),
+                0 0 20px rgba(37, 99, 235, 0.3);
+  }
+  20%, 40%, 60%, 80% {
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.2),
+                0 0 10px rgba(37, 99, 235, 0.2);
+  }
+}
+
 /* Task Item Expanded */
 .task-item-expanded {
   background-color: var(--color-bg);

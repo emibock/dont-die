@@ -52,7 +52,7 @@ export function TaskItem({ task }: TaskItemProps) {
   // Show expanded view
   if (isExpanded) {
     return (
-      <div ref={setNodeRef} style={style} className="task-item-wrapper">
+      <div ref={setNodeRef} style={style} className="task-item-wrapper" data-task-id={task.id}>
         <TaskItemExpanded task={task} onCollapse={handleCollapse} />
       </div>
     )
@@ -60,7 +60,7 @@ export function TaskItem({ task }: TaskItemProps) {
 
   // Show compact view
   return (
-    <div ref={setNodeRef} style={style} className="task-item">
+    <div ref={setNodeRef} style={style} className="task-item" data-task-id={task.id}>
       <button
         className="drag-handle"
         aria-label={`Drag to reorder "${task.content}"`}

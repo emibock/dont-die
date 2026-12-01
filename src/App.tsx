@@ -8,6 +8,7 @@ import { ExportImport } from './components/ExportImport.tsx'
 import { DarkModeToggle } from './components/DarkModeToggle.tsx'
 import { LavaTestHarness } from './components/LavaTestHarness.tsx'
 import { InstallPrompt } from './components/InstallPrompt.tsx'
+import { RandomTaskPicker } from './components/RandomTaskPicker.tsx'
 
 function App() {
   const [isHydrated, setIsHydrated] = useState(false)
@@ -58,6 +59,7 @@ function App() {
 
       <main className="app-main">
         <GamificationBar />
+        <RandomTaskPicker />
         <TaskList />
         <ArchiveView />
         <ExportImport />
